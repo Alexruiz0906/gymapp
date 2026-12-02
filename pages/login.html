@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GymApp | Login</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-slate-100 flex justify-center items-center p-4">
+    <main class="w-full max-w-sm bg-white rounded-2xl shadow p-8">
+        <h1 class="text-2xl font-bold text-center mb-6">GymApp</h1>
+        <form action="" class="space-y-4">
+            <div>
+                <label for="user">Usuario</label>
+                <input type="text" name="user" autocomplete="username" class="w-full border rounder-lg px-3 py-2">
+            </div>
+            <div>
+                <label for="password">Contrasena</label>
+                <input type="password" name="password" id="password" autocomplete="current-password" class="w-full border rounder-lg px-3 py-2">
+            </div>
+            <button id="login-btn" type="submit" class="w-full bg-indigo-600 text-white rounded-lg py-2 font-semibold hover:bg-indigo-700 disabled:opacity-50">Ingresar</button>
+        </form>
+    </main>
+</body>
+</html>
