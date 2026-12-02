@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GymApp | Login</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../css/base.css">
+</head>
+<body class="min-h-screen bg-[var(--color-background)] flex justify-center items-center p-4">
+    <main class="w-full max-w-sm bg-[var(--color-primary-container)] rounded-2xl shadow p-8">
+        <h1 class="text-2xl font-bold text-center mb-6 text-[var(--color-on-primary-container)]">GymApp</h1>
+        <form action="" class="space-y-4">
+            <div>
+                <label for="user" class="text-[var(--color-on-primary-container)]">Usuario</label>
+                <input type="text" name="user" autocomplete="username" class="w-full border rounder-lg px-3 py-2 bg-[var(--color-surface-container)]">
+            </div>
+            <div>
+                <label for="password" class="text-[var(--color-on-primary-container)]">Contrasena</label>
+                <input type="password" name="password" id="password" autocomplete="current-password" class="w-full border rounder-lg px-3 py-2 bg-[var(--color-surface-container)]">
+            </div>
+            <button id="login-btn" type="submit" class="w-full bg-[var(--color-primary)] text-white rounded-lg py-2 font-semibold hover:bg-indigo-700 disabled:opacity-50">Ingresar</button>
+        </form>
+    </main>
+</body>
+</html>

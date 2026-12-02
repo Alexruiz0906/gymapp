@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GymApp | Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../css/base.css">
+</head>
+<body class="min-h-screen">
+    <header class="bg-[var(--color-primary-container)]">
+        <div class="max-w-5xl mx-auto flex items-center justify-between p-4">
+            <h1 class="text-[var(--color-on-primary-container)] font-bold">GymApp</h1>
+            <button class="bg-[var(--color-primary)] text-[var(--color-on-primary)] rounded-lg px-3 py-1 font-semibold">Cerrar Sesion</button>
+        </div>
+
+    </header>
+    <main class="max-w-5xl mx-auto p-4 grid gap-6 md:grid-cols-3">
+        <section class="rounded-2xl shadow p-6 md:col-span-1 bg-[var(--color-primary-container)]">
+            <h2 class="text-[var(--color-on-primary-container)]">Inscribir socio</h2>
+            <form class="space-y-3" novalidate>
+                <div>
+                    <label for="name" class="text-[var(--color-on-primary-container)]">Nombre</label>
+                    <input type="text" name="name" class="text-[var(--color-on-primary-container)] w-full border rounded-lg px-3 py-2">
+                </div>
+                <div>
+                    <label for="document" class="text-[var(--color-on-primary-container)]">Documento</label>
+                    <input type="text" name="document" id="document" class="text-[var(--color-on-primary-container)] w-full border rounded-lg px-3 py-2">
+                </div>
+                <div>
+                    <label for="birthDate" class="text-[var(--color-on-primary-container)]">Fecha de nacimiento</label>
+                    <input type="date" name="birthDate" id="birthDate" class="text-[var(--color-on-primary-container)] w-full border rounded-lg px-3 py-2">
+                </div>
+                <div>
+                    <label for="plan" class="text-[var(--color-on-primary-container)]">Plan</label>
+                    <select name="plan" id="plan" class="text-[var(--color-on-primary-container)] w-full border rounded-lg px-3 py-2">
+                        <option value="" selected disabled>Selecciona tu plan</option>
+                        <option value="mensual">Mensual</option>
+                        <option value="trimestral">Trimestral</option>
+                        <option value="anual">Anual</option>
+                    </select>
+                </div>
+                <button type="submit" class="text-[var(--color-on-primary-container)] bg-[var(--color-primary)] rounded-lg py-2 font-semibold hover:bg-indigo-700 disabled:opacity-50">Inscribir</button>
+            </form>
+        </section>
+        <section class="md:col-span-2">
+            <h2 class="text-lg font-bold mb-4">Socios</h2>
+            <p id="memberStatus"></p>
+            <ul id="memberList"></ul>
+        </section>
+
+    </main>
+    
+</body>
+</html>

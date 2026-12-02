@@ -1,0 +1,211 @@
+/* ==========================================================================
+   GymApp — Tokens base (generado desde gymapp_design_system.md)
+   ========================================================================== */
+
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Space+Grotesk:wght@600;700&family=Space+Mono&display=swap");
+
+:root {
+   /* ---------- Colores (light) ----------
+     Regla general: cada color "X" tiene su pareja "on-X".
+     "on-X" es el color del TEXTO o ICONO que va ENCIMA de un fondo "X".
+     Ej: botón con background: var(--color-primary) → color: var(--color-on-primary).
+     Los "-container" son versiones más suaves para fondos grandes o destacados. */
+
+   /* PRIMARY (verde petróleo): la acción principal y la marca.
+     → Botones "Inscribir socio" e "Iniciar sesión", logo/nombre GymApp,
+       borde de un input con foco (:focus), enlaces importantes. */
+   --color-primary: #004349;
+   --color-on-primary: #ffffff; /* texto del botón primario */
+   /* → Encabezado/header de la app, fondo de la tarjeta "Hola, admin",
+       fila seleccionada en la tabla de socios. */
+   --color-primary-container: #0d5c63;
+   --color-on-primary-container: #90d2da; /* texto sobre ese header/tarjeta */
+
+   /* SECONDARY (lima): estados positivos y "membresía activa".
+     → Texto/icono de "Plan activo", mensaje "Socio inscrito correctamente". */
+   --color-secondary: #3f6a00;
+   --color-on-secondary: #ffffff;
+   /* → Fondo de la insignia (badge) "Activo" o del aviso de éxito. */
+   --color-secondary-container: #aef35e;
+   --color-on-secondary-container: #426e00; /* texto dentro de esa insignia */
+
+   /* TERTIARY (marrón/naranja): acento extra, para lo que no es ni éxito ni error.
+     → Insignia "Plan por vencer", "Pendiente", destacar un plan distinto
+       (ej. plan anual vs mensual). Úsalo poco. */
+   --color-tertiary: #5c310d;
+   --color-on-tertiary: #ffffff;
+   --color-tertiary-container: #784722;
+   --color-on-tertiary-container: #fcb88a;
+
+   /* ERROR (rojo): validaciones y acciones destructivas.
+     → Botón "Eliminar", texto "El documento ya está registrado",
+       borde rojo del input inválido. */
+   --color-error: #ba1a1a;
+   --color-on-error: #ffffff; /* texto del botón "Eliminar" */
+   /* → Caja de alerta: "No pudimos conectar con el servidor",
+       "Debe inscribirse con un acudiente en la recepción." */
+   --color-error-container: #ffdad6;
+   --color-on-error-container: #93000a; /* texto dentro de esa alerta */
+
+   /* BACKGROUND: el fondo de toda la página (body). */
+   --color-background: #f8fafa;
+   --color-on-background: #191c1d; /* texto general del body */
+
+   /* SURFACES: fondos de "capas" (tarjetas, paneles, tablas).
+     Cuanto más "high", más gris/oscuro; "lowest" es blanco puro. */
+   --color-surface: #f8fafa; /* lienzo base (igual que background) */
+   --color-surface-dim: #d8dada; /* fondo apagado, ej. botón deshabilitado */
+   --color-surface-bright: #f8fafa; /* superficie más clara posible */
+   --color-surface-container-lowest: #ffffff; /* tarjetas principales: login, formulario de inscripción, lista de socios */
+   --color-surface-container-low: #f2f4f4; /* paneles secundarios, fondo de la columna/sidebar */
+   --color-surface-container: #eceeee; /* encabezado de la tabla (thead), fondo de inputs */
+   --color-surface-container-high: #e6e8e8; /* :hover de filas de la tabla */
+   --color-surface-container-highest: #e1e3e3; /* fila activa / :active, chips o tags neutros */
+   --color-on-surface: #191c1d; /* texto principal: nombres de socios, títulos */
+   --color-surface-variant: #dbe4e5; /* fondo de insignias neutras, separadores gruesos */
+   --color-on-surface-variant: #3f484a; /* texto secundario: labels de inputs, fechas, placeholders, ayudas */
+
+   /* OUTLINES: bordes. */
+   --color-outline: #6f797a; /* borde de inputs y botones secundarios (outline) */
+   --color-outline-variant: #bfc8c9; /* bordes sutiles de 1px: tarjetas, líneas entre filas, <hr> */
+
+   /* INVERSE: elementos que van "al revés" del tema (oscuros en tema claro).
+     → Toast/snackbar flotante: "Socio eliminado". */
+   --color-inverse-surface: #2e3131; /* fondo del toast */
+   --color-inverse-on-surface: #eff1f1; /* texto del toast */
+   --color-inverse-primary: #8fd1d9; /* botón/enlace dentro del toast, ej. "Deshacer" */
+
+   --color-shadow: #000000; /* base para box-shadow (con transparencia, ej. rgb(0 0 0 / 8%)) */
+   --color-scrim: #000000; /* capa oscura detrás de un modal (con opacidad ~40%) */
+
+   /* ---------- Tipografía: familias ---------- */
+   --font-display: "Space Grotesk", system-ui, sans-serif;
+   --font-body: "Instrument Sans", system-ui, sans-serif;
+   --font-mono: "Space Mono", ui-monospace, monospace;
+
+   /* ---------- Tipografía: escala ---------- */
+   /* display-md */
+   --display-md-size: 36px;
+   --display-md-weight: 700;
+   --display-md-line: 44px;
+   --display-md-tracking: -0.5px;
+   /* display-md-mobile */
+   --display-md-mobile-size: 28px;
+   --display-md-mobile-weight: 700;
+   --display-md-mobile-line: 34px;
+   --display-md-mobile-tracking: -0.25px;
+   /* headline-lg */
+   --headline-lg-size: 24px;
+   --headline-lg-weight: 600;
+   --headline-lg-line: 32px;
+   --headline-lg-tracking: -0.25px;
+   /* headline-md */
+   --headline-md-size: 20px;
+   --headline-md-weight: 600;
+   --headline-md-line: 28px;
+   --headline-md-tracking: -0.15px;
+   /* title-md */
+   --title-md-size: 16px;
+   --title-md-weight: 600;
+   --title-md-line: 24px;
+   --title-md-tracking: 0px;
+   /* body-md */
+   --body-md-size: 14px;
+   --body-md-weight: 400;
+   --body-md-line: 20px;
+   --body-md-tracking: 0px;
+   /* body-sm */
+   --body-sm-size: 12px;
+   --body-sm-weight: 400;
+   --body-sm-line: 16px;
+   --body-sm-tracking: 0.1px;
+   /* label-lg */
+   --label-lg-size: 14px;
+   --label-lg-weight: 600;
+   --label-lg-line: 20px;
+   --label-lg-tracking: 0.1px;
+   /* label-sm */
+   --label-sm-size: 12px;
+   --label-sm-weight: 500;
+   --label-sm-line: 16px;
+   --label-sm-tracking: 0.25px;
+   /* mono-md */
+   --mono-md-size: 13px;
+   --mono-md-weight: 400;
+   --mono-md-line: 20px;
+   --mono-md-tracking: 0px;
+
+   /* ---------- Espaciado ---------- */
+   --space-xs: 4px;
+   --space-sm: 8px;
+   --space-md: 12px;
+   --space-lg: 16px;
+   --space-xl: 24px;
+   --space-section: 32px;
+   --space-page-margin: 24px;
+
+   /* ---------- Bordes redondeados ---------- */
+   --radius-sm: 4px;
+   --radius: 8px;
+   --radius-md: 12px;
+   --radius-lg: 16px;
+   --radius-xl: 24px;
+   --radius-full: 9999px;
+
+   /* ---------- Movimiento ---------- */
+   --motion-state-change: 120ms ease-out;
+   --motion-surface-enter: 220ms cubic-bezier(0.2, 0, 0, 1);
+   --motion-surface-exit: 150ms cubic-bezier(0.3, 0, 1, 1);
+
+   /* ---------- Layout ---------- */
+   --container-max: 1280px;
+}
+
+/* ---------- Colores (dark) ----------
+   Por defecto la app usa SIEMPRE el tema claro.
+   El oscuro solo se activa si pones data-theme="dark" en <html>:
+     <html lang="es" data-theme="dark">
+   o desde JS: document.documentElement.dataset.theme = "dark"; */
+:root[data-theme="dark"] {
+      --color-primary: #8fd1d9;
+      --color-on-primary: #00363b;
+      --color-primary-container: #0d5c63;
+      --color-on-primary-container: #90d2da;
+
+      --color-secondary: #96d947;
+      --color-on-secondary: #1e3700;
+      --color-secondary-container: #63a109;
+      --color-on-secondary-container: #162a00;
+
+      --color-tertiary: #fcb889;
+      --color-on-tertiary: #4e2503;
+      --color-tertiary-container: #784722;
+      --color-on-tertiary-container: #fcb88a;
+
+      --color-error: #ffb4ab;
+      --color-on-error: #690005;
+      --color-error-container: #93000a;
+      --color-on-error-container: #ffdad6;
+
+      --color-background: #111414;
+      --color-on-background: #e1e3e3;
+
+      --color-surface: #111414;
+      --color-surface-dim: #111414;
+      --color-surface-bright: #363a3a;
+      --color-surface-container-lowest: #0b0f0f;
+      --color-surface-container-low: #191c1d;
+      --color-surface-container: #1d2021;
+      --color-surface-container-high: #272b2b;
+      --color-surface-container-highest: #323536;
+      --color-on-surface: #e1e3e3;
+      --color-surface-variant: #3f484a;
+      --color-on-surface-variant: #bfc8c9;
+
+      --color-outline: #899294;
+      --color-outline-variant: #3f484a;
+
+      --color-inverse-surface: #e1e3e3;
+      --color-inverse-on-surface: #2e3131;
+      --color-inverse-primary: #20686f;
+   }
